@@ -1,5 +1,8 @@
 # Manar Schedule System
 
+> Part of the M.GH.AL Technology Ecosystem  
+> Developed and maintained by **Mohammed Ghaleb Alaosimi**.
+
 A comprehensive university schedule management system built with React, Node.js, Express, and PostgreSQL.
 
 ## 🚀 Features
@@ -164,9 +167,19 @@ NODE_ENV=production
 - Check schema.prisma for syntax errors
 - Ensure PostgreSQL user has proper permissions
 
-## 📝 License
+## License and source attribution
 
-ISC License - See LICENSE file for details
+The repository does not currently contain a `LICENSE` file, and GitHub does not identify a repository license. The previous README reference to an ISC license is therefore not supported by a license file in this repository. The applicable license and any third-party source obligations must be verified before reuse or redistribution. This documentation update does not create or change licensing terms.
+
+## M.GH.AL Technology Ecosystem
+
+Part of the M.GH.AL Technology Ecosystem. Developed and maintained by **Mohammed Ghaleb Alaosimi**.
+
+- Website: https://mghalaosimi-web.vercel.app
+- GitHub: https://github.com/mghalaosimi-web
+- LinkedIn: https://www.linkedin.com/in/mohammed-alaosimi-038155443/
+- ORCID: https://orcid.org/0009-0000-6007-3170
+- Credly: https://www.credly.com/users/mohammed-ghaleb-al-aosimi
 
 ## 👥 Support
 
